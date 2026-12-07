@@ -1,4 +1,4 @@
-# Beauty E-Commerce RAG Chatbot 🛍️
+# RUSS: RAG-Based Tutor for Specific Subjects
 
 LinkedIn write-up: https://www.linkedin.com/posts/elsayed-elmandoh-b5849a1b8_can-an-air-gapped-ai-tutor-answer-curriculum-activity-7438317665930067968-TdoF?utm_source=share&utm_medium=member_desktop&rcm=ACoAADKeEvQBHt4xOmwiQTXdmYQjiJS81WuE3sc
 
